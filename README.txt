@@ -4,4 +4,7 @@ Les éléments de chaque TP sont rangés dans Assets\Nolan_Assets dans le dossie
 TP1 :
 -> Lancer la scène Assets\Nolan_Assets\TP1\Scenes\TP1.unity
 
+TP2 :
+-> Lancer la scène Assets\Nolan_Assets\TP2\Scenes\TP2.unity
+
 Nolan Lavollée - 5260874
