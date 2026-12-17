@@ -7,4 +7,7 @@ TP1 :
 TP2 :
 -> Lancer la scène Assets\Nolan_Assets\TP2\Scenes\TP2.unity
 
+TP3 :
+-> Lancer la scène Assets\Nolan_Assets\TP3\Scenes\TP3.unity
+
 Nolan Lavollée - 5260874
